@@ -1,0 +1,48 @@
+export const EXAM_DOMAINS = [
+  {
+    id: 1,
+    key: "security",
+    label: "Security",
+    labelZh: "設計安全架構",
+    shortLabel: "Security",
+    percentage: 30,
+    scoredTarget: 15,
+    pilotTarget: 5,
+    sourceUrl: "https://docs.aws.amazon.com/zh_tw/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain1.html",
+  },
+  {
+    id: 2,
+    key: "resilient",
+    label: "Resilient",
+    labelZh: "設計彈性架構",
+    shortLabel: "Resilient",
+    percentage: 26,
+    scoredTarget: 13,
+    pilotTarget: 4,
+    sourceUrl: "https://docs.aws.amazon.com/zh_tw/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain2.html",
+  },
+  {
+    id: 3,
+    key: "performance",
+    label: "High performance",
+    labelZh: "設計高效能架構",
+    shortLabel: "Performance",
+    percentage: 24,
+    scoredTarget: 12,
+    pilotTarget: 4,
+    sourceUrl: "https://docs.aws.amazon.com/zh_tw/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain3.html",
+  },
+  {
+    id: 4,
+    key: "cost",
+    label: "Cost optimized",
+    labelZh: "設計成本最佳化架構",
+    shortLabel: "Cost",
+    percentage: 20,
+    scoredTarget: 10,
+    pilotTarget: 2,
+    sourceUrl: "https://docs.aws.amazon.com/zh_tw/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03-domain4.html",
+  },
+];
+
+export const DOMAIN_BY_ID = Object.fromEntries(EXAM_DOMAINS.map((domain) => [domain.id, domain]));

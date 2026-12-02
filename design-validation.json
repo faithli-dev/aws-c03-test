@@ -1,0 +1,50 @@
+{
+  "method": "Local static comparison; external design.md CLI not executed",
+  "checks": [
+    {
+      "token": "primary",
+      "matchesRuntime": true
+    },
+    {
+      "token": "accent",
+      "matchesRuntime": true
+    },
+    {
+      "token": "success",
+      "matchesRuntime": true
+    },
+    {
+      "token": "warning",
+      "matchesRuntime": true
+    },
+    {
+      "token": "danger",
+      "matchesRuntime": true
+    },
+    {
+      "token": "canvas",
+      "matchesRuntime": true
+    },
+    {
+      "token": "surface",
+      "matchesRuntime": true
+    },
+    {
+      "token": "line",
+      "matchesRuntime": true
+    },
+    {
+      "token": "muted",
+      "matchesRuntime": true
+    },
+    {
+      "check": "canonical sections",
+      "passed": true
+    },
+    {
+      "check": "runtime radius",
+      "passed": true
+    }
+  ],
+  "errors": 0
+}

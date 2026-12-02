@@ -1,0 +1,13 @@
+node_modules/
+.build/
+data/progress.sqlite
+data/progress.sqlite-shm
+data/progress.sqlite-wal
+premium-audit.json
+.DS_Store
+test-results/
+playwright-report/
+.test-data/
+
+# separate repo: github.com/faithli-dev/aws-c03-note
+aws-c03-note/
